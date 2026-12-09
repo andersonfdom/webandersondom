@@ -12,7 +12,7 @@ import { NotFoundPage } from './pages/NotFoundPage'
 import articles from './data/articles.json'
 
 const routes = [
-  { path: '/', element: <HomePage />, title: 'Anderson Domingos', description: 'Sites profissionais, landing pages, lojas virtuais, sistemas e integrações. Anderson Domingos, engenheiro de software sênior com mais de 12 anos de experiência.' },
+  { path: '/', element: <HomePage />, title: 'Anderson Domingos', description: 'Site que não gera contato, operação em planilhas ou sistema lento? Anderson Domingos cria sites, lojas e sistemas, integra ferramentas e moderniza aplicações. Chame no WhatsApp.' },
   { path: '/sobre', element: <AboutPage />, title: 'Sobre mim', description: 'Conheça Anderson Domingos, engenheiro de software sênior em Londrina, com mais de 12 anos de experiência em sistemas corporativos, integrações e modernização.' },
   { path: '/contato', element: <ContactPage />, title: 'Vamos conversar', description: 'Conte o desafio da sua empresa e prepare uma conversa direta com Anderson Domingos pelo WhatsApp ou e-mail.' },
   { path: '/blog', element: <BlogPage />, title: 'Blog', description: 'Artigos sobre sistemas, integrações e performance para tomar melhores decisões de tecnologia no seu negócio.' },
@@ -51,7 +51,7 @@ export function renderPage(path: string, assets: RenderAssets = { script: '/src/
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#f8f9fc" />
+<meta name="theme-color" content="#07182e" />
 <meta name="google-adsense-account" content="ca-pub-3112624056041021" />
 <script async src="https://pagead2.googlesync.com/pagead/js/adsbygoogle.js?client=ca-pub-3112624056041021" crossorigin="anonymous"></script>
 <meta name="description" content="${escapeHtml(page.description)}" />
@@ -66,13 +66,13 @@ export function renderPage(path: string, assets: RenderAssets = { script: '/src/
 <meta property="og:url" content="${escapeHtml(url)}" />
 <meta property="og:image" content="${image}" />
 <meta property="og:site_name" content="Anderson Domingos" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="${escapeHtml(fullTitle)}" />
 <meta name="twitter:description" content="${escapeHtml(page.description)}" />
 <meta name="twitter:image" content="${image}" />
 <title>${escapeHtml(fullTitle)}</title>
 ${assets.styles.map((href) => `<link rel="stylesheet" crossorigin href="${escapeHtml(href)}" />`).join('\n')}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Anderson Fernando Domingos","jobTitle":"Engenheiro de Software Sênior","url":"https://andersondom.com/","image":"${image}","sameAs":["https://www.linkedin.com/in/anderson-dom"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://andersondom.com/#business","name":"Anderson Domingos","slogan":"Tecnologia que resolve. Negócios que evoluem.","url":"https://andersondom.com/","image":"https://andersondom.com/assets/images/anderson-domingos.jpg","telephone":"+55 43 99190-3568","email":"anderson@andersondom.com","priceRange":"Sob consulta","address":{"@type":"PostalAddress","streetAddress":"Rua Takabumi Murata, 303, Palhano","addressLocality":"Londrina","addressRegion":"PR","postalCode":"86055-580","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"},"founder":{"@id":"https://andersondom.com/#anderson"},"sameAs":["https://www.linkedin.com/in/anderson-dom","https://www.instagram.com/andersondom.dev/","https://github.com/andersonfdom","https://www.youtube.com/@andersonfdomingos"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Criação de sites profissionais"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Landing pages"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lojas virtuais"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sistemas web personalizados"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Integrações e APIs"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automações"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Modernização de aplicações"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Manutenção e suporte"}}]},{"@type":"Person","@id":"https://andersondom.com/#anderson","name":"Anderson Fernando Domingos","jobTitle":"Engenheiro de Software Sênior","url":"https://andersondom.com/sobre","image":"https://andersondom.com/assets/images/anderson-domingos.jpg","telephone":"+55 43 99190-3568","address":{"@type":"PostalAddress","addressLocality":"Londrina","addressRegion":"PR","addressCountry":"BR"},"sameAs":["https://www.linkedin.com/in/anderson-dom","https://www.instagram.com/andersondom.dev/","https://github.com/andersonfdom","https://www.youtube.com/@andersonfdomingos"],"knowsAbout":["Java","Spring Boot",".NET","React","Angular","APIs REST","Apache Kafka","AWS","Kubernetes","PostgreSQL"]}]}</script>
 </head>
 <body>
 <div id="root">${app}</div>

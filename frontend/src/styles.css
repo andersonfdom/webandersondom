@@ -30,3 +30,82 @@ License: GPL-2.0-or-later
 @media(max-width:380px){.container{width:calc(100% - 32px)}.hero h1{font-size:39px}.services-grid{grid-template-columns:1fr}.service-card h3{min-height:0;font-size:23px}.service-card p{font-size:13px}.service-card p.service-lead{font-size:12px}.service-card .text-link{font-size:12px}.hero-visual{max-width:calc(100% - 10px)}.profile-card{padding-inline:18px}.profile-card h2{font-size:20px}.profile-bottom{font-size:7px}.company-names{gap:19px}.company-tcs>span{display:none}.contact-channel small{font-size:10px}.brief-panel{padding:22px 18px}.page-hero h1{font-size:33px}.contact-hero h1{font-size:31px}.cta-panel h2{font-size:26px}.footer-label{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.button:hover,.service-card:hover{transform:none}}
 @media print{.site-header,.site-footer,.cta-section,.article-aside,.menu-toggle,.hero-actions,.brief-panel,.category-filter,.search-form{display:none!important}.container{width:100%}.section{padding:20px 0}.article-layout{display:block}.article-header h1{font-size:30px}body{color:#000;background:#fff;font-size:12px}.results-section{color:#000;background:#fff}.results-section p,.results-section strong{color:#000}.profile-card{transform:none;box-shadow:none}.post-art{break-inside:avoid}a{text-decoration:underline}}
+
+/* Conversão premium — navy, dourado e WhatsApp (2026) */
+:root{
+  --ink:#10233c; --muted:#52657c; --purple:#0a2a4d; --purple-dark:#07182e;
+  --lavender:#eef3f9; --surface:#f5f8fc; --line:#dbe5f0; --navy:#07182e;
+  --green:#0b6e39; --gold:#c69a2e; --gold-soft:#f3d98b;
+}
+body{font-size:16px}
+:focus-visible{outline-color:var(--gold)}
+.eyebrow{color:#8a6414}
+.eyebrow.light{color:var(--gold-soft)}
+.button{border-radius:999px;background:linear-gradient(135deg,#0d3159,#07182e);box-shadow:0 10px 24px rgba(7,24,46,.16)}
+.button:hover{background:linear-gradient(135deg,#123d6d,#0a2444);box-shadow:0 14px 30px rgba(7,24,46,.22)}
+.button-large{min-height:58px;padding:16px 28px;font-size:15px}
+.button-whatsapp{background:linear-gradient(135deg,#128c4a,#0b6e39);color:#fff}
+.button-whatsapp:hover{background:linear-gradient(135deg,#17a356,#0d7a40);color:#fff;box-shadow:0 14px 30px rgba(11,110,57,.28)}
+.text-link:hover{color:#8a6414}
+.site-header{background:rgba(255,255,255,.94);border-bottom-color:rgba(198,154,46,.28);box-shadow:0 8px 30px rgba(7,24,46,.05)}
+.brand-mark{background:linear-gradient(145deg,#0d3159,#07182e);color:#fff;font-size:17px;letter-spacing:.02em;padding-right:0;border:1px solid rgba(198,154,46,.65);box-shadow:inset 0 0 0 3px rgba(243,217,139,.14)}
+.brand-name small{color:#8a6414}
+.nav-list a:hover,.nav-list a[aria-current=page]{color:#8a6414}
+.nav-list a[aria-current=page]:after{background:var(--gold)}
+.hero{background:radial-gradient(circle at 88% 8%,rgba(198,154,46,.20),transparent 30%),linear-gradient(180deg,#f7fafd 0%,#eef4fa 100%)}
+.hero h1 span,.page-hero h1 span{color:#8a6414}
+.hero-description strong{color:var(--ink)}
+.hero-trust{display:flex;flex-wrap:wrap;gap:10px 20px;list-style:none;margin:24px 0 0;padding:0;color:var(--muted);font-size:12.5px;font-weight:650}
+.hero-trust li{display:flex;align-items:center;gap:7px}
+.hero-trust .icon{width:16px;height:16px;color:var(--green)}
+.profile-card{background:linear-gradient(160deg,#ffffff,#eef3f9);border-color:rgba(198,154,46,.45);box-shadow:0 24px 55px rgba(7,24,46,.14)}
+.profile-spark{color:var(--gold)}
+.portrait-ring{box-shadow:0 0 0 6px rgba(198,154,46,.18),0 18px 36px rgba(7,24,46,.18)}
+.profile-bottom{color:#0b6e39;font-weight:800}
+.experience-stamp{background:var(--navy);color:#fff;border:1px solid rgba(243,217,139,.55);box-shadow:0 18px 38px rgba(7,24,46,.24)}
+.experience-stamp span{color:var(--gold-soft)}
+.pains-section{background:#fff}
+.pains-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pain-card{display:flex;flex-direction:column;gap:12px;padding:26px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,#fff,#f8fbfe);transition:transform .2s,box-shadow .2s,border-color .2s}
+.pain-card:hover{transform:translateY(-5px);border-color:rgba(198,154,46,.75);box-shadow:0 20px 42px rgba(7,24,46,.12)}
+.pain-card h3{margin:0;font-size:20px}
+.pain-card p{flex:1;margin:0;font-size:14px}
+.pain-card .text-link{color:#0b6e39}
+.service-card,.post-card,.portfolio-card{border-radius:20px}
+.service-card:hover,.post-card:hover,.portfolio-card:hover{border-color:rgba(198,154,46,.65);box-shadow:0 20px 42px rgba(7,24,46,.11)}
+.service-icon{background:#eef3f9;color:#0a2a4d;border:1px solid rgba(198,154,46,.35)}
+.service-cta{color:#0b6e39;font-weight:850}
+.results-section{background:radial-gradient(circle at 90% 0%,rgba(198,154,46,.24),transparent 32%),linear-gradient(145deg,#07182e,#0d3159)}
+.results-grid strong{color:var(--gold-soft)}
+.result-context{color:#d8e4f2}
+.section-cta{display:flex;justify-content:center;margin-top:34px}
+.cta-panel{background:radial-gradient(circle at 92% 0%,rgba(243,217,139,.28),transparent 34%),linear-gradient(135deg,#0d3159,#07182e);border:1px solid rgba(243,217,139,.45);box-shadow:0 24px 55px rgba(7,24,46,.22)}
+.cta-panel p{color:#d8e4f2;font-size:14px;max-width:620px}
+.cta-actions{align-items:stretch}
+.cta-secondary{display:inline-flex;align-items:center;justify-content:center;gap:9px;color:#fff;font-size:13px;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+.cta-secondary .icon{width:16px}
+.site-footer{background:linear-gradient(180deg,#f7fafd,#eef3f9);border-top:1px solid rgba(198,154,46,.35)}
+.footer-main p{font-size:13px}
+.footer-links>a{font-size:13px}
+.footer-bottom{flex-wrap:wrap;gap:12px 26px}
+.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:200;display:inline-flex;align-items:center;gap:9px;min-height:56px;padding:14px 20px;border-radius:999px;background:linear-gradient(135deg,#128c4a,#0b6e39);color:#fff;font-weight:850;box-shadow:0 18px 42px rgba(11,110,57,.34);border:2px solid rgba(255,255,255,.85);transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(11,110,57,.4)}
+.whatsapp-float .icon{width:24px;height:24px}
+.page-hero{background:radial-gradient(circle at 90% 0%,rgba(198,154,46,.18),transparent 30%),linear-gradient(180deg,#f7fafd,#eef4fa)}
+.blog-hero-cta{font-size:14px}
+.blog-hero-cta a,.faq-grid a{color:#0b6e39;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.author-links{display:flex;flex-wrap:wrap;gap:10px 22px}
+.contact-channel:hover strong{color:#0b6e39}
+.article-contact .button{width:100%}
+@media(max-width:1150px){.pains-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){
+  .pains-grid{grid-template-columns:1fr}
+  .hero-trust{display:grid;gap:8px}
+  .whatsapp-float{right:14px;bottom:14px;min-height:54px;padding:13px 17px}
+  .footer-bottom{padding-bottom:92px}
+  .cta-actions{width:100%}
+  .button-large{width:100%}
+  .hero-actions .button-large{width:auto;flex:1 1 240px}
+}
+@media(prefers-reduced-motion:reduce){.pain-card:hover,.whatsapp-float:hover{transform:none}}
+@media print{.whatsapp-float{display:none!important}}

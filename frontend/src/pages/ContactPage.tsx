@@ -64,14 +64,15 @@ export function ContactPage() {
   return (
     <main id="main">
       <Seo title="Vamos conversar" description="Conte o desafio da sua empresa e prepare uma conversa direta com Anderson Domingos pelo WhatsApp ou e-mail." path="/contato" />
-      <section className="page-hero contact-hero"><div className="container"><span className="eyebrow">VAMOS CONSTRUIR O PRÓXIMO PASSO</span><h1>Um desafio na sua empresa.<br /><span>Uma conversa para começar.</span></h1><p>Você não precisa chegar com todas as respostas.<br />Conte o que está acontecendo e o que gostaria de melhorar.</p></div></section>
+      <section className="page-hero contact-hero"><div className="container"><span className="eyebrow">VAMOS CONSTRUIR O PRÓXIMO PASSO</span><h1>Um desafio na sua empresa.<br /><span>Uma conversa para começar.</span></h1><p>Você não precisa chegar com o escopo pronto.<br />Conte o que está travando e o que gostaria de melhorar.</p><div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Quero explicar um desafio da minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar agora no WhatsApp</a></div></div></section>
       <section className="section contact-section"><div className="container contact-grid">
         <div className="contact-info">
           <div className="contact-person"><img src={site.photo} width="80" height="80" alt="Anderson Domingos" /><div><strong>Anderson Domingos</strong><span>Seu contato, do início à entrega.</span></div></div>
           <h2>Prefere ir direto ao ponto?</h2><p>Me chame no WhatsApp ou envie um e-mail. Escolha o canal que funciona melhor para você.</p>
-          <a className="contact-channel" href={whatsappUrl()} target="_blank" rel="noopener noreferrer"><span className="service-icon"><Icon name="chat" /></span><span><strong>WhatsApp</strong><small>Começar uma conversa</small></span><Icon name="diagonal" /></a>
+          <a className="contact-channel" href={whatsappUrl()} target="_blank" rel="noopener noreferrer"><span className="service-icon"><Icon name="chat" /></span><span><strong>WhatsApp Business</strong><small>{site.whatsappDisplay} · seg–sex, 9h–18h</small></span><Icon name="diagonal" /></a>
           <a className="contact-channel" href={`mailto:${site.email}`}><span className="service-icon"><Icon name="mail" /></span><span><strong>E-mail</strong><small>{site.email}</small></span><Icon name="diagonal" /></a>
-          <div className="contact-location"><Icon name="pin" /><span>Londrina, Paraná<br />Atendimento remoto para outras regiões.</span></div>
+          <div className="contact-location"><Icon name="pin" /><span>{site.address}<br />Atendimento remoto em todo o Brasil.</span></div>
+          <div className="contact-location"><Icon name="clock" /><span>{site.hours}<br />Contato direto com Anderson.</span></div>
           <div className="contact-expectations"><h3>O que acontece depois?</h3><ol><li>Entendemos o problema e o contexto.</li><li>Avaliamos se posso ajudar e por onde começar.</li><li>Alinhamos uma proposta para o próximo passo.</li></ol></div>
         </div>
         <div className="brief-panel">
@@ -86,10 +87,10 @@ export function ContactPage() {
               <div className="form-field"><label htmlFor="brief-message">Qual é o seu desafio? <span>*</span></label><textarea id="brief-message" name="mensagem" rows={5} required minLength={20} maxLength={2000} placeholder="Como funciona hoje? O que está atrapalhando? O que você gostaria de melhorar?" value={brief.message} onChange={(event) => { update('message', event.target.value); event.target.setCustomValidity('') }} /><small>De 20 a 2.000 caracteres. Não inclua senhas ou dados sensíveis.</small></div>
               <div className="form-field"><label htmlFor="brief-timing">Quando pretende começar? <small>(opcional)</small></label><select id="brief-timing" name="prazo" value={brief.timing} onChange={(event) => update('timing', event.target.value)}><option value="">Ainda estou avaliando</option><option>Assim que possível</option><option>Nos próximos 30 dias</option><option>Nos próximos 3 meses</option><option>Estou planejando para mais adiante</option></select></div>
               <p className="form-privacy">Este formulário só prepara uma mensagem no seu navegador. Nada é enviado ou salvo no site. Na próxima etapa, você escolhe abrir o WhatsApp e enviar. <Link to="/privacidade">Entenda a privacidade.</Link></p>
-              <button className="button button-full" type="submit">Preparar conversa no WhatsApp <Icon name="arrow" /></button><p className="form-required">* Campos obrigatórios · Sem compromisso de contratação</p>
+              <button className="button button-full button-whatsapp" type="submit"><Icon name="chat" /> Preparar conversa no WhatsApp</button><p className="form-required">* Campos obrigatórios · Sem compromisso de contratação</p>
             </form>
           ) : (
-            <div id="brief-result" className="brief-result"><h3 ref={resultTitle} tabIndex={-1}>Sua mensagem está pronta.</h3><p>Revise o resumo abaixo. Ao continuar, o WhatsApp abrirá com a mensagem — o envio final é feito por você.</p><pre>{prepared}</pre><a className="button button-full" href={whatsappUrl(prepared)} target="_blank" rel="noopener noreferrer">Abrir conversa no WhatsApp <Icon name="diagonal" /></a><button type="button" className="text-link brief-edit" onClick={() => { setPrepared(null); window.setTimeout(() => nameInput.current?.focus(), 0) }}>Editar resumo</button></div>
+            <div id="brief-result" className="brief-result"><h3 ref={resultTitle} tabIndex={-1}>Sua mensagem está pronta.</h3><p>Revise o resumo abaixo. Ao continuar, o WhatsApp abrirá com a mensagem — o envio final é feito por você.</p><pre>{prepared}</pre><a className="button button-full button-whatsapp" href={whatsappUrl(prepared)} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Abrir conversa no WhatsApp</a><button type="button" className="text-link brief-edit" onClick={() => { setPrepared(null); window.setTimeout(() => nameInput.current?.focus(), 0) }}>Editar resumo</button></div>
           )}
         </div>
       </div></section>

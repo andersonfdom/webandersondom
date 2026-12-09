@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Icon } from './Icon'
-import { site } from './Footer'
+import { site, whatsappUrl } from './Footer'
 
 export function PostArt({ category }: { category: string }) {
   const variant = category === 'Integrações' ? 'connect' : category === 'Performance' ? 'chart' : 'code'
@@ -54,7 +54,7 @@ export function AuthorBox() {
   return (
     <div className="author-box">
       <img src={site.photo} width="72" height="72" alt="Anderson Domingos" loading="lazy" />
-      <div><strong>Escrito por Anderson Domingos</strong><p>Engenheiro de software sênior. Mais de 12 anos conectando tecnologia aos desafios de negócio.</p><Link className="text-link" to="/sobre">Conheça minha trajetória <Icon name="arrow" /></Link></div>
+      <div><strong>Escrito por Anderson Domingos</strong><p>Engenheiro de software sênior. Mais de 12 anos conectando tecnologia aos desafios de negócio.</p><span className="author-links"><Link className="text-link" to="/sobre">Conheça minha trajetória <Icon name="arrow" /></Link><a className="text-link" href={whatsappUrl('Olá, Anderson! Li um artigo seu e quero conversar sobre minha empresa.')} target="_blank" rel="noopener noreferrer">Chamar no WhatsApp <Icon name="arrow" /></a></span></div>
     </div>
   )
 }

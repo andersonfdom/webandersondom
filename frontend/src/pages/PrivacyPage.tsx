@@ -20,7 +20,7 @@ export function PrivacyPage() {
         <p>Novos serviços de publicidade e análise de audiência podem alterar esse comportamento. Esta política deve ser revisada antes de ativá-los.</p>
         <h2>Seus direitos e como entrar em contato</h2>
         <p>Para solicitar informações sobre o tratamento de dados, acesso, correção ou eliminação quando aplicável, entre em contato com Anderson Fernando Domingos pelo e-mail <a href="mailto:anderson@andersondom.com">anderson@andersondom.com</a>. Obrigações legais podem exigir a conservação de determinados registros.</p>
-        <p><Link to="/contato">Falar sobre privacidade</Link></p>
+        <p><Link to="/contato">Falar sobre privacidade</Link> · <Link to="/">Voltar para o início</Link></p>
       </div>
     </main>
   )

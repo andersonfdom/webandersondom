@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Icon } from './Icon'
+import { whatsappUrl } from './site'
 
 export function Brand({ footer = false }: { footer?: boolean }) {
   return (
     <Link className={`brand${footer ? ' footer-brand' : ''}`} to="/" aria-label="Anderson Domingos — página inicial">
-      <span className="brand-mark" aria-hidden="true">ad<span>.</span></span>
-      <span className="brand-name">anderson<span>domingos</span>{!footer && <small>TECNOLOGIA &amp; NEGÓCIOS</small>}</span>
+      <span className="brand-mark" aria-hidden="true">AD</span>
+      <span className="brand-name">anderson<span>domingos</span>{!footer && <small>TECNOLOGIA QUE RESOLVE</small>}</span>
     </Link>
   )
 }
@@ -56,7 +57,7 @@ export function Header() {
             <li><NavLink to="/sobre">Sobre</NavLink></li>
             <li><NavLink to="/blog">Blog</NavLink></li>
           </ul>
-          <Link className="button button-small" to="/contato">Vamos conversar <Icon name="diagonal" /></Link>
+          <a className="button button-small button-whatsapp" href={whatsappUrl('Olá, Anderson! Vim pelo site e gostaria de conversar sobre um projeto para minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a>
         </nav>
       </div>
     </header>

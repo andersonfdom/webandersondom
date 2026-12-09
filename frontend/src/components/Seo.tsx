@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 
-export const defaultDescription = 'Sites profissionais, landing pages, lojas virtuais, sistemas e integrações. Anderson Domingos, engenheiro de software sênior com mais de 12 anos de experiência.'
+export const defaultDescription = 'Site que não gera contato, operação em planilhas ou sistema lento? Anderson Domingos cria sites, lojas e sistemas, integra ferramentas e moderniza aplicações. Chame no WhatsApp.'
 
 type SeoProps = {
   title: string
@@ -29,10 +29,10 @@ export function Seo({ title, description = defaultDescription, path = '/', image
     document.documentElement.lang = 'pt-BR'
     setMeta('meta[name="description"]', { name: 'description', content: description })
     setMeta('meta[name="robots"]', { name: 'robots', content: noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large' })
-    setMeta('meta[name="theme-color"]', { name: 'theme-color', content: '#f8f9fc' })
+    setMeta('meta[name="theme-color"]', { name: 'theme-color', content: '#07182e' })
     const openGraph = { 'og:locale': 'pt_BR', 'og:type': type, 'og:title': fullTitle, 'og:description': description, 'og:url': url, 'og:image': fullImage, 'og:site_name': 'Anderson Domingos' }
     Object.entries(openGraph).forEach(([property, content]) => setMeta(`meta[property="${property}"]`, { property, content }))
-    setMeta('meta[name="twitter:card"]', { name: 'twitter:card', content: 'summary' })
+    setMeta('meta[name="twitter:card"]', { name: 'twitter:card', content: 'summary_large_image' })
     setMeta('meta[name="twitter:title"]', { name: 'twitter:title', content: fullTitle })
     setMeta('meta[name="twitter:description"]', { name: 'twitter:description', content: description })
     setMeta('meta[name="twitter:image"]', { name: 'twitter:image', content: fullImage })

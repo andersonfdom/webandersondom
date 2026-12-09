@@ -1,0 +1,18 @@
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Dependências e caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Builds temporários e metadados locais
+frontend/dist/.ssr/
+*.tsbuildinfo
+.DS_Store
