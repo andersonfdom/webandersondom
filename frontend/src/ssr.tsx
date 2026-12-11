@@ -78,6 +78,15 @@ export function renderPage(path: string, assets: RenderAssets = { script: '/src/
 <meta name="theme-color" content="#07182e" />
 <meta name="google-adsense-account" content="ca-pub-3112624056041021" />
 <script async src="https://pagead2.googlesync.com/pagead/js/adsbygoogle.js?client=ca-pub-3112624056041021" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-37DSEZBTTW"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500 });
+      try { if (localStorage.getItem('andersondom-consent-v1') === 'accepted') gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' }); } catch (e) {}
+      gtag('js', new Date());
+      gtag('config', 'G-37DSEZBTTW', { anonymize_ip: true, allow_google_signals: false, linker: { domains: ['andersondom.com', 'diagnostico.andersondom.com'] } });
+    </script>
 <meta name="description" content="${escapeHtml(page.description)}" />
 <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}" />
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />

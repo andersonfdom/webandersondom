@@ -163,3 +163,14 @@ body{font-size:16px}
 .diagnostic-fallback>div{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:980px){.diagnostic-promo,.diagnostic-hero-grid{grid-template-columns:1fr}.diagnostic-steps{grid-template-columns:1fr}.diagnostic-frame-heading,.diagnostic-fallback{display:grid}}
 @media(max-width:700px){.diagnostic-highlights{grid-template-columns:1fr}.diagnostic-hero{padding:64px 0 56px}.diagnostic-frame{height:82vh;min-height:620px}.diagnostic-fallback .button{width:100%;justify-content:center}}
+
+/* Consentimento de cookies */
+.consent-banner{position:fixed;left:22px;bottom:22px;z-index:210;width:min(430px,calc(100vw - 44px));background:rgba(7,24,46,.97);color:#eef4fa;border:1px solid rgba(227,185,78,.55);border-radius:18px;padding:18px;box-shadow:0 24px 60px rgba(7,24,46,.32)}
+.consent-banner p{margin:0;font-size:13.5px;line-height:1.55}
+.consent-banner a{color:#e3b94e;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.consent-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:14px}
+.consent-actions button{min-height:42px;padding:10px 18px;border-radius:999px;font:inherit;font-weight:850;cursor:pointer}
+.consent-refuse{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.consent-accept{background:linear-gradient(135deg,#e3b94e,#c69a2e);color:#07182e;border:1px solid #e3b94e}
+@media(max-width:700px){.consent-banner{left:14px;right:14px;bottom:82px;width:auto;padding:16px}.consent-actions button{flex:1}}
+@media print{.consent-banner{display:none!important}}

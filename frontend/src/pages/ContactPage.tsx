@@ -4,6 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { site, whatsappUrl } from '../components/Footer'
 import { Icon } from '../components/Icon'
 import { Seo } from '../components/Seo'
+import { trackEvent } from '../components/analytics'
 
 const serviceOptions = [
   'Criação de sites profissionais',
@@ -58,6 +59,7 @@ export function ContactPage() {
       message.reportValidity()
       return
     }
+    trackEvent('envio_contato', { origem: 'formulario_contato', servico: brief.service })
     setPrepared(buildMessage(brief))
   }
 
