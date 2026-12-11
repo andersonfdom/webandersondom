@@ -4,7 +4,7 @@ import { Seo } from '../components/Seo'
 export function PrivacyPage() {
   return (
     <main id="main" className="standard-page">
-      <Seo title="Política de privacidade" description="Como as informações compartilhadas no site e nos canais de contato de Anderson Domingos são tratadas." path="/privacidade" />
+      <Seo title="Política de privacidade" description="Política de privacidade do site de Anderson Domingos: como informações compartilhadas no site, diagnóstico e canais de contato são tratadas." path="/privacidade" />
       <header className="page-hero"><div className="container narrow"><span className="eyebrow">ANDERSON DOMINGOS</span><h1>Política de privacidade</h1></div></header>
       <div className="container narrow entry-content page-content">
         <p>Esta página explica como as informações são tratadas neste site profissional de Anderson Fernando Domingos. Última atualização: 19 de novembro de 2026.</p>

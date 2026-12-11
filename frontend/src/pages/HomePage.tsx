@@ -5,6 +5,7 @@ import { PostCard } from '../components/PostCard'
 import { Seo } from '../components/Seo'
 import { site, whatsappUrl } from '../components/Footer'
 import articles from '../data/articles.json'
+import { DiagnosticPromo } from '../components/DiagnosticPromo'
 
 const services = [
   { icon: 'window' as const, number: '01', name: 'Criação de sites profissionais', lead: 'Sua empresa bem apresentada.\nSeu cliente encontra o caminho.', description: 'Sites institucionais com identidade, conteúdo claro e estrutura pensada para gerar credibilidade e oportunidades.', deliverables: ['Design responsivo', 'SEO técnico', 'Conteúdo e identidade'], interest: 'Criação de sites profissionais' },
@@ -47,14 +48,14 @@ const faqs = [
 export function HomePage() {
   return (
     <main id="main">
-      <Seo title="Anderson Domingos" path="/" />
+      <Seo title="Anderson Domingos | Sites, sistemas e automação para empresas" description="Sites profissionais, lojas virtuais, sistemas web, automação, integração de sistemas e modernização para empresas. Anderson Domingos, em Londrina/PR, com atendimento remoto em todo o Brasil." path="/" />
       <section className="hero">
         <div className="container hero-grid">
           <div className="hero-copy">
             <span className="eyebrow"><span className="status-dot" /> LONDRINA/PR · ATENDIMENTO REMOTO EM TODO O BRASIL</span>
             <h1>Sua empresa travada<br />por site, planilha<br /><span>ou sistema lento?</span></h1>
             <p className="hero-description"><strong>Tecnologia que resolve. Negócios que evoluem.</strong> Eu crio sites e lojas que conduzem o visitante ao contato, sistemas que organizam a operação e integrações que eliminam retrabalho — com escopo claro e conversa direta com quem constrói.</p>
-            <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Vim pelo site e quero explicar um desafio da minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a><a className="text-link" href="#dores">Identificar meu problema <Icon name="arrow" /></a></div>
+            <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Vim pelo site e quero explicar um desafio da minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a><Link className="text-link" to="/diagnostico">Fazer diagnóstico gratuito <Icon name="arrow" /></Link></div>
             <ul className="hero-trust"><li><Icon name="check" /> Direto com Anderson, sem intermediários</li><li><Icon name="check" /> Seg–sex, das 9h às 18h</li><li><Icon name="check" /> Não precisa ter o escopo pronto</li></ul>
           </div>
           <div className="hero-visual">
@@ -88,6 +89,7 @@ export function HomePage() {
           ))}</div>
         </div>
       </section>
+      <DiagnosticPromo />
       <section id="servicos" className="section services-section">
         <div className="container">
           <div className="section-heading"><div><span className="eyebrow">COMO POSSO AJUDAR</span><h2>Do primeiro site<br />à próxima evolução.</h2></div><p>Soluções para apresentar, vender, conectar<br />e organizar — sem complexidade desnecessária.</p></div>
@@ -100,7 +102,7 @@ export function HomePage() {
             </article>
           ))}</div>
           <div className="complementary-services"><span>Também posso ajudar com</span><div>{complementaryServices.map((service) => <a key={service.interest} href={whatsappUrl(`Olá, Anderson! Tenho interesse em ${service.interest.toLowerCase()} para minha empresa.`)} target="_blank" rel="noopener noreferrer">{service.name}<Icon name="diagonal" /></a>)}</div></div>
-          <div className="services-note"><Icon name="chat" /><p>Não sabe por onde começar? <a href={whatsappUrl('Olá, Anderson! Não sei exatamente qual serviço preciso. Posso explicar meu cenário?')} target="_blank" rel="noopener noreferrer">Explique seu cenário no WhatsApp.</a></p></div>
+          <div className="services-note"><Icon name="chat" /><p>Não sabe por onde começar? <Link to="/diagnostico">Faça o diagnóstico gratuito</Link> ou <a href={whatsappUrl('Olá, Anderson! Não sei exatamente qual serviço preciso. Posso explicar meu cenário?')} target="_blank" rel="noopener noreferrer">explique seu cenário no WhatsApp.</a></p></div>
         </div>
       </section>
       <section className="section affiliate-section" aria-labelledby="affiliate-title">

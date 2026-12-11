@@ -11,6 +11,8 @@ export const site = {
   address: 'Rua Takabumi Murata, 303, Palhano, Londrina/PR, CEP 86055-580',
   hours: 'Segunda a sexta, das 9h às 18h',
   photo: '/assets/images/anderson-domingos.jpg',
+  diagnosticUrl: 'https://diagnostico.andersondom.com/',
+  diagnosticAppUrl: 'https://diagnostico-de-automacao-para-empresas.hotmart.app/',
 }
 
 export function whatsappUrl(message = 'Olá, Anderson! Gostaria de conversar sobre um projeto.') {

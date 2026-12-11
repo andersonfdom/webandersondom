@@ -146,6 +146,7 @@ class BackendTests(unittest.TestCase):
         status, body = self.call("GET", "/sitemap.xml")
         self.assertEqual(status, 200)
         self.assertIn(b"https://andersondom.com/blog/sistema-lento", body)
+        self.assertIn(b"https://andersondom.com/diagnostico", body)
         self.assertEqual(json.loads(self.call("GET", "/api/content")[1]), {
             "posts": ["integracao-de-sistemas", "sistema-lento", "sistema-sob-medida"],
             "updatedAt": "2026-11-25",

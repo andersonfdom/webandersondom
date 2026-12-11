@@ -54,6 +54,7 @@ export function Header() {
             <li><Link to="/#servicos">Serviços</Link></li>
             <li><Link to="/#resultados">Resultados</Link></li>
             <li><Link to="/#portfolio">Portfólio</Link></li>
+            <li><NavLink to="/diagnostico">Diagnóstico</NavLink></li>
             <li><NavLink to="/sobre">Sobre</NavLink></li>
             <li><NavLink to="/blog">Blog</NavLink></li>
           </ul>

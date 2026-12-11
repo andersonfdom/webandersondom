@@ -202,7 +202,7 @@ def guess_media_type(path: Path) -> str:
 
 @app.get("/robots.txt", include_in_schema=False)
 def robots():
-    return Response("User-agent: *\nAllow: /\nSitemap: https://andersondom.com/sitemap.xml\n", media_type="text/plain")
+    return Response("User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: https://andersondom.com/sitemap.xml\n", media_type="text/plain")
 
 
 ARTICLE_PATHS = {
@@ -214,9 +214,19 @@ ARTICLE_PATHS = {
 
 @app.get("/sitemap.xml", include_in_schema=False)
 def sitemap():
-    urls = ["/", "/sobre", "/contato", "/blog", "/privacidade"] + [f"/blog/{slug}" for slug in sorted(ARTICLE_PATHS)]
+    pages = [
+        ("/", "weekly", "1.0"),
+        ("/diagnostico", "weekly", "0.95"),
+        ("/sobre", "monthly", "0.8"),
+        ("/contato", "monthly", "0.85"),
+        ("/blog", "weekly", "0.75"),
+        ("/privacidade", "yearly", "0.3"),
+    ] + [(f"/blog/{slug}", "monthly", "0.7") for slug in sorted(ARTICLE_PATHS)]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    xml += "".join(f"<url><loc>https://andersondom.com{quote(path, safe='/')}</loc></url>\n" for path in urls)
+    xml += "".join(
+        f"<url><loc>https://andersondom.com{quote(path, safe='/')}</loc><changefreq>{freq}</changefreq><priority>{priority}</priority></url>\n"
+        for path, freq, priority in pages
+    )
     xml += "</urlset>"
     return Response(xml, media_type="application/xml")
 

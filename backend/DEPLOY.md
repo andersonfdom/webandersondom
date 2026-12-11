@@ -14,7 +14,7 @@ public_html/
 ├── index.html
 ├── 404.html
 ├── assets/
-├── blog/  sobre/  contato/  privacidade/
+├── blog/  diagnostico/  sobre/  contato/  privacidade/
 └── api/                     <- pasta do backend (item 2)
 ```
 
@@ -74,6 +74,7 @@ então nada precisa ser ajustado para o caminho de montagem.
 |---|---|
 | `https://andersondom.com/` | HTML do site (200) |
 | `https://andersondom.com/sobre` | HTML (200) |
+| `https://andersondom.com/diagnostico` | HTML (200) |
 | `https://andersondom.com/api/health` | `{"status":"ok"}` |
 | `https://andersondom.com/api/content` | JSON com posts |
 | `https://andersondom.com/robots.txt` | texto simples |

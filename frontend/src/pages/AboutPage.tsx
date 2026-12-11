@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { CallToAction, site, whatsappUrl } from '../components/Footer'
 import { Icon } from '../components/Icon'
 import { Seo } from '../components/Seo'
@@ -15,8 +16,8 @@ const career = [
 export function AboutPage() {
   return (
     <main id="main">
-      <Seo title="Sobre mim" description="Conheça Anderson Domingos, engenheiro de software sênior em Londrina, com mais de 12 anos de experiência em sistemas corporativos, integrações e modernização." path="/sobre" />
-      <section className="page-hero"><div className="container about-page-hero"><div><span className="eyebrow">TECNOLOGIA É FEITA POR PESSOAS</span><h1>Prazer, Anderson.<br /><span>Seu parceiro técnico.</span></h1><p>Engenheiro de software sênior, 12+ anos de experiência.<br />Você fala direto com quem entende o problema e constrói a solução.</p><div className="hero-actions"><a className="button button-whatsapp" href={whatsappUrl('Olá, Anderson! Vi sua trajetória no site e quero conversar sobre um projeto.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a><a className="text-link" href="#trajetoria">Ver trajetória <Icon name="arrow" /></a></div></div><img className="about-portrait" src={site.photo} width="200" height="200" alt="Anderson Domingos" fetchPriority="high" /></div></section>
+      <Seo title="Sobre Anderson Domingos, engenheiro de software sênior" description="Conheça Anderson Domingos, engenheiro de software sênior em Londrina/PR, com mais de 12 anos em sistemas corporativos, APIs, integração de sistemas, automação e modernização. Atendimento remoto no Brasil." path="/sobre" />
+      <section className="page-hero"><div className="container about-page-hero"><div><span className="eyebrow">TECNOLOGIA É FEITA POR PESSOAS</span><h1>Prazer, Anderson.<br /><span>Seu parceiro técnico.</span></h1><p>Engenheiro de software sênior, 12+ anos de experiência.<br />Você fala direto com quem entende o problema e constrói a solução.</p><div className="hero-actions"><a className="button button-whatsapp" href={whatsappUrl('Olá, Anderson! Vi sua trajetória no site e quero conversar sobre um projeto.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a><Link className="text-link" to="/diagnostico">Fazer diagnóstico gratuito <Icon name="arrow" /></Link><a className="text-link" href="#trajetoria">Ver trajetória <Icon name="arrow" /></a></div></div><img className="about-portrait" src={site.photo} width="200" height="200" alt="Anderson Domingos, engenheiro de software sênior em Londrina/PR" fetchPriority="high" decoding="async" /></div></section>
       <section className="section"><div className="container about-grid">
         <div className="entry-content about-intro">
           <h2>Software precisa fazer sentido para o negócio.</h2>

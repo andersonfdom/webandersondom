@@ -10,6 +10,7 @@ import { ContactPage } from './pages/ContactPage'
 import { BlogPage } from './pages/BlogPage'
 import { ArticlePage } from './pages/ArticlePage'
 import { PrivacyPage } from './pages/PrivacyPage'
+import { DiagnosticPage } from './pages/DiagnosticPage'
 import { NotFoundPage } from './pages/NotFoundPage'
 import './styles.css'
 
@@ -25,6 +26,7 @@ createRoot(document.getElementById('root')!).render(
         <Route path="/contato" element={<ContactPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<ArticlePage />} />
+        <Route path="/diagnostico" element={<DiagnosticPage />} />
         <Route path="/privacidade" element={<PrivacyPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
