@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Icon } from './Icon'
-import { whatsappUrl } from './site'
+import { site, whatsappUrl } from './site'
 
 export function Brand({ footer = false }: { footer?: boolean }) {
   return (
@@ -54,7 +54,7 @@ export function Header() {
             <li><Link to="/#servicos">Serviços</Link></li>
             <li><Link to="/#resultados">Resultados</Link></li>
             <li><Link to="/#portfolio">Portfólio</Link></li>
-            <li><NavLink to="/diagnostico">Diagnóstico</NavLink></li>
+            <li><a href={site.diagnosticUrl}>Diagnóstico</a></li>
             <li><NavLink to="/sobre">Sobre</NavLink></li>
             <li><NavLink to="/blog">Blog</NavLink></li>
           </ul>

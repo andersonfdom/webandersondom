@@ -19,7 +19,7 @@ export function Footer() {
           <Link to="/#servicos">Serviços</Link>
           <Link to="/#resultados">Resultados</Link>
           <Link to="/#portfolio">Portfólio</Link>
-          <Link to="/diagnostico">Diagnóstico gratuito</Link>
+          <a href={site.diagnosticUrl}>Diagnóstico gratuito</a>
           <Link to="/sobre">Sobre mim</Link>
           <Link to="/blog">Blog</Link>
         </div>
@@ -58,7 +58,7 @@ export function CallToAction() {
         </div>
         <div className="cta-actions">
           <a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Vim pelo site. Quero explicar um desafio da minha empresa e entender o próximo passo.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a>
-          <Link className="cta-secondary" to="/diagnostico">Fazer diagnóstico gratuito <Icon name="arrow" /></Link>
+          <a className="cta-secondary" href={site.diagnosticUrl}>Fazer diagnóstico gratuito <Icon name="arrow" /></a>
           <span>Contato direto comigo, seg–sex das 9h às 18h. Sem intermediários.</span>
         </div>
       </div>

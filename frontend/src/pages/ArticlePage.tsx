@@ -36,7 +36,7 @@ export function ArticlePage() {
         </header>
         <div className="container article-layout">
           <div><div className="article-cover"><PostArt category={article.category} /></div><div className="entry-content"><RichContent html={article.content} /></div><AuthorBox /></div>
-          <aside className="article-aside"><div className="article-contact"><span className="service-icon"><Icon name="chat" /></span><h2>Faz sentido para<br />o seu negócio?</h2><p>Vamos entender como aplicar essas ideias ao seu cenário, sem compromisso de contratação.</p><a className="button button-whatsapp" href={whatsappUrl(`Olá, Anderson! Li o artigo “${article.title}” e quero conversar sobre minha empresa.`)} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Conversar no WhatsApp</a><Link className="text-link" to="/diagnostico">Fazer diagnóstico gratuito <Icon name="arrow" /></Link><span className="aside-note">Contato direto. Sem intermediários.</span></div></aside>
+          <aside className="article-aside"><div className="article-contact"><span className="service-icon"><Icon name="chat" /></span><h2>Faz sentido para<br />o seu negócio?</h2><p>Vamos entender como aplicar essas ideias ao seu cenário, sem compromisso de contratação.</p><a className="button button-whatsapp" href={whatsappUrl(`Olá, Anderson! Li o artigo “${article.title}” e quero conversar sobre minha empresa.`)} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Conversar no WhatsApp</a><a className="text-link" href={site.diagnosticUrl}>Fazer diagnóstico gratuito <Icon name="arrow" /></a><span className="aside-note">Contato direto. Sem intermediários.</span></div></aside>
         </div>
       </article>
       <CallToAction />

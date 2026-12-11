@@ -55,7 +55,7 @@ export function HomePage() {
             <span className="eyebrow"><span className="status-dot" /> LONDRINA/PR · ATENDIMENTO REMOTO EM TODO O BRASIL</span>
             <h1>Sua empresa travada<br />por site, planilha<br /><span>ou sistema lento?</span></h1>
             <p className="hero-description"><strong>Tecnologia que resolve. Negócios que evoluem.</strong> Eu crio sites e lojas que conduzem o visitante ao contato, sistemas que organizam a operação e integrações que eliminam retrabalho — com escopo claro e conversa direta com quem constrói.</p>
-            <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Vim pelo site e quero explicar um desafio da minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a><Link className="text-link" to="/diagnostico">Fazer diagnóstico gratuito <Icon name="arrow" /></Link></div>
+            <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Vim pelo site e quero explicar um desafio da minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a><a className="text-link" href={site.diagnosticUrl}>Fazer diagnóstico gratuito <Icon name="arrow" /></a></div>
             <ul className="hero-trust"><li><Icon name="check" /> Direto com Anderson, sem intermediários</li><li><Icon name="check" /> Seg–sex, das 9h às 18h</li><li><Icon name="check" /> Não precisa ter o escopo pronto</li></ul>
           </div>
           <div className="hero-visual">
@@ -102,7 +102,7 @@ export function HomePage() {
             </article>
           ))}</div>
           <div className="complementary-services"><span>Também posso ajudar com</span><div>{complementaryServices.map((service) => <a key={service.interest} href={whatsappUrl(`Olá, Anderson! Tenho interesse em ${service.interest.toLowerCase()} para minha empresa.`)} target="_blank" rel="noopener noreferrer">{service.name}<Icon name="diagonal" /></a>)}</div></div>
-          <div className="services-note"><Icon name="chat" /><p>Não sabe por onde começar? <Link to="/diagnostico">Faça o diagnóstico gratuito</Link> ou <a href={whatsappUrl('Olá, Anderson! Não sei exatamente qual serviço preciso. Posso explicar meu cenário?')} target="_blank" rel="noopener noreferrer">explique seu cenário no WhatsApp.</a></p></div>
+          <div className="services-note"><Icon name="chat" /><p>Não sabe por onde começar? <a href={site.diagnosticUrl}>Faça o diagnóstico gratuito</a> ou <a href={whatsappUrl('Olá, Anderson! Não sei exatamente qual serviço preciso. Posso explicar meu cenário?')} target="_blank" rel="noopener noreferrer">explique seu cenário no WhatsApp.</a></p></div>
         </div>
       </section>
       <section className="section affiliate-section" aria-labelledby="affiliate-title">

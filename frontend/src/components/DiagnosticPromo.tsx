@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { Icon } from './Icon'
 import { site, whatsappUrl } from './site'
 
@@ -21,7 +20,7 @@ export function DiagnosticPromo() {
             {highlights.map((item) => <li key={item}><Icon name="check" />{item}</li>)}
           </ul>
           <div className="diagnostic-actions">
-            <Link className="button button-gold button-large" to="/diagnostico">Começar diagnóstico gratuito <Icon name="arrow" /></Link>
+            <a className="button button-gold button-large" href={site.diagnosticUrl}>Começar diagnóstico gratuito <Icon name="arrow" /></a>
             <a className="diagnostic-whatsapp-link" href={whatsappUrl('Olá, Anderson! Quero fazer o diagnóstico de automação da minha empresa e entender o próximo passo.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Prefiro falar no WhatsApp</a>
           </div>
           <span className="diagnostic-note">Resultado orientativo. Depois, se fizer sentido, você pode pedir uma triagem gratuita de até 15 minutos comigo.</span>
