@@ -28,11 +28,9 @@ const complementaryServices = [
 ]
 
 const projects = [
-  { name: 'NewCenter Cursos', shortName: 'NewCenter', domain: 'newcentercursos.com', category: 'Educação', type: 'Site institucional', description: 'Apresentação de cursos presenciais e online, unidades e canais de matrícula para a NewCenter.', tags: ['Cursos', 'Matrículas'], url: 'https://www.newcentercursos.com/', theme: 'coral', featured: true },
-  { name: 'Múltipla Escolha Educação', shortName: 'Múltipla Escolha', domain: 'multiplaescolhaedu.com.br', category: 'Educação', type: 'Portal EAD', description: 'Portal de cursos EAD com catálogo, conteúdo institucional, blog e integrações para matrícula e parceiros.', tags: ['Catálogo EAD', 'Integrações'], url: 'https://multiplaescolhaedu.com.br/', theme: 'blue', featured: true },
-  { name: 'Múltipla Escolha Viagens', shortName: 'Múltipla Viagens', domain: 'multiplaescolhaviagens.com', category: 'Turismo', type: 'Site institucional', description: 'Site de turismo com destinos, pacotes de viagem e contato para um atendimento personalizado.', tags: ['Pacotes', 'Destinos'], url: 'https://multiplaescolhaviagens.com/', theme: 'orange' },
-  { name: 'Opportunity EAD', shortName: 'Opportunity', domain: 'opportunityead.com', category: 'Educação', type: 'Plataforma EAD', description: 'Plataforma de educação a distância com catálogo, planos, formulários e áreas para representantes e franqueados.', tags: ['Plataforma', 'Formulários'], url: 'https://opportunityead.com/', theme: 'green' },
-  { name: 'Instrutor Elinho', shortName: 'Instrutor Elinho', domain: 'instrutorelinho.com.br', category: 'Serviços', type: 'Landing page', description: 'Página para aulas de habilitação nas categorias A e B, com pacotes, perguntas frequentes e contato pelo WhatsApp.', tags: ['Habilitação', 'WhatsApp'], url: 'https://instrutorelinho.com.br/', theme: 'gold' },
+  { name: 'Catálogo no WhatsApp — demonstração', shortName: 'Catálogo WhatsApp', domain: 'demonstração ilustrativa', category: 'Prova PME', type: 'Demonstração rotulada', description: 'Exemplo de como cliente vê produtos e preços, monta o pedido e chama no WhatsApp já organizado. Sem cliente inventado: seu catálogo usa seus produtos, preços e fotos reais.', tags: ['Pedido organizado', 'Preço visível'], url: 'https://wa.me/5543991903568?text=Ol%C3%A1%2C%20Anderson!%20Quero%20ver%20a%20demonstra%C3%A7%C3%A3o%20do%20cat%C3%A1logo%20no%20WhatsApp.', theme: 'green', featured: true },
+  { name: 'Diagnóstico de Automação', shortName: 'Diagnóstico', domain: 'diagnostico.andersondom.com', category: 'Prova PME', type: 'Ferramenta gratuita', description: 'Quiz de 10 perguntas para estimar horas perdidas, gargalos e primeiro passo antes de investir. Prova prática de triagem, sem promessa de venda.', tags: ['10 perguntas', 'Primeiro passo'], url: 'https://diagnostico.andersondom.com/', theme: 'blue', featured: true },
+  { name: 'Projetos técnicos no GitHub', shortName: 'GitHub', domain: 'github.com/andersonfdom', category: 'Prova técnica', type: 'Código público', description: 'Projetos públicos de backend, RAG com citações, embeddings/banco vetorial e Machine Learning aplicado, com README, testes e limitações honestas.', tags: ['Java', 'Python/FastAPI', 'RAG'], url: 'https://github.com/andersonfdom', theme: 'gold' },
 ]
 
 const faqs = [
@@ -147,7 +145,7 @@ export function HomePage() {
       </section>
       <section id="portfolio" className="section portfolio-section" aria-labelledby="portfolio-title">
         <div className="container">
-          <div className="section-heading"><div><span className="eyebrow">PORTFÓLIO</span><h2 id="portfolio-title">Projetos reais.<br />Ideias no ar.</h2></div><p>Uma seleção de sites e plataformas<br />desenvolvidos para diferentes segmentos.</p></div>
+          <div className="section-heading"><div><span className="eyebrow">PROVA PRÁTICA</span><h2 id="portfolio-title">Veja antes<br />de decidir.</h2></div><p>Demonstrações clicáveis e rotuladas,<br />sem cliente ou depoimento inventado.</p></div>
           <div className="portfolio-grid">{projects.map((project) => (
             <a className={`portfolio-card${project.featured ? ' portfolio-card-featured' : ''}`} key={project.domain} href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Visitar ${project.name} (abre em nova aba)`}>
               <div className={`portfolio-preview portfolio-theme-${project.theme}`} aria-hidden="true">
@@ -168,7 +166,7 @@ export function HomePage() {
               </div>
             </a>
           ))}</div>
-          <p className="portfolio-note">Os projetos abrem em uma nova aba. As prévias são composições visuais em CSS.</p>
+          <p className="portfolio-note">Antes: foto solta, preço no direct e pedido enterrado na conversa. Depois: cliente vê preço, monta pedido e chama no WhatsApp com contexto. Demonstração ilustrativa; o seu usa produtos, preços e fotos reais da sua empresa.</p>
           <div className="section-cta"><a className="button button-whatsapp" href={whatsappUrl('Olá, Anderson! Vi seu portfólio e quero conversar sobre um site ou plataforma para minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Quero um projeto assim</a></div>
         </div>
       </section>
