@@ -5,27 +5,26 @@ import { PostCard } from '../components/PostCard'
 import { Seo } from '../components/Seo'
 import { site, whatsappUrl } from '../components/Footer'
 import articles from '../data/articles.json'
-import { DiagnosticPromo } from '../components/DiagnosticPromo'
 
 const services = [
   { icon: 'window' as const, number: '01', name: 'Criação de sites profissionais', lead: 'Sua empresa bem apresentada.\nSeu cliente encontra o caminho.', description: 'Sites institucionais com identidade, conteúdo claro e estrutura pensada para gerar credibilidade e oportunidades.', deliverables: ['Design responsivo', 'SEO técnico', 'Conteúdo e identidade'], interest: 'Criação de sites profissionais' },
-  { icon: 'chart' as const, number: '02', name: 'Landing pages para vendas', lead: 'Uma página. Um objetivo.\nMais chances de converter.', description: 'Páginas focadas em uma oferta, com mensagem direta e chamadas para ação que conduzem o visitante ao próximo passo.', deliverables: ['Foco em conversão', 'Copy e chamadas', 'Integrações e métricas'], interest: 'Landing pages para vendas' },
-  { icon: 'cart' as const, number: '03', name: 'Lojas virtuais', lead: 'Seu catálogo aberto.\nSuas vendas sem fronteiras.', description: 'E-commerce com experiência de compra simples, catálogo organizado e integrações para pagamento, entrega e gestão.', deliverables: ['Catálogo e checkout', 'Pagamentos e frete', 'Gestão de pedidos'], interest: 'Lojas virtuais' },
-  { icon: 'connect' as const, number: '04', name: 'Automações e integrações', lead: 'Menos tarefas manuais.\nMais ferramentas conversando.', description: 'APIs e automações que conectam plataformas, reduzem retrabalho e mantêm as informações fluindo pela operação.', deliverables: ['Integração entre sistemas', 'Rotinas automatizadas', 'APIs e dados'], interest: 'Automações e integrações' },
-  { icon: 'support' as const, number: '05', name: 'Manutenção e suporte', lead: 'Seu projeto acompanhado.\nSua operação protegida.', description: 'Correções, atualizações, melhorias de desempenho e acompanhamento técnico para o site evoluir com segurança.', deliverables: ['Correções e atualizações', 'Performance e segurança', 'Suporte recorrente'], interest: 'Manutenção e suporte' },
-  { icon: 'code' as const, number: '06', name: 'Sistemas web personalizados', lead: 'Sua operação cresceu.\nO sistema precisa acompanhar.', description: 'Aplicações e ferramentas internas alinhadas aos seus processos, do backend à interface, sem forçar o negócio a se adaptar.', deliverables: ['Regras do seu negócio', 'Painéis e relatórios', 'Backend e interface'], interest: 'Sistemas web personalizados' },
+  { icon: 'chart' as const, number: '02', name: 'Lojas e catálogos no WhatsApp', lead: 'Cliente escolhe.\nPedido chega pronto.', description: 'Catálogo online com produtos, preços e botão que monta o pedido e envia direto para o seu WhatsApp.', deliverables: ['Produtos e preços organizados', 'Pedido montado no WhatsApp', 'Link para Instagram e Google'], interest: 'loja/catálogo no WhatsApp' },
+  { icon: 'cart' as const, number: '03', name: 'Sistemas web sob medida', lead: 'Sua operação cresceu.\nO sistema precisa acompanhar.', description: 'Aplicações e ferramentas internas alinhadas aos seus processos, do backend à interface, sem forçar o negócio a se adaptar.', deliverables: ['Regras do seu negócio', 'Painéis e relatórios', 'Backend e interface'], interest: 'sistema web sob medida' },
+  { icon: 'connect' as const, number: '04', name: 'Integrações e APIs', lead: 'Menos tarefas manuais.\nMais ferramentas conversando.', description: 'APIs e automações que conectam plataformas, reduzem retrabalho e mantêm as informações fluindo pela operação.', deliverables: ['Integração entre sistemas', 'Rotinas automatizadas', 'APIs e dados'], interest: 'integrações e APIs' },
+  { icon: 'support' as const, number: '05', name: 'Automações', lead: 'Menos tarefa manual.\nMais tempo para vender.', description: 'Rotinas que reduzem retrabalho: avisos, follow-up, organização de pedidos e tarefas repetitivas com regra clara.', deliverables: ['Rotinas automatizadas', 'Avisos e follow-up', 'Menos retrabalho'], interest: 'automações' },
+  { icon: 'code' as const, number: '06', name: 'Modernização de aplicações', lead: 'Sistema lento ou antigo.\nEvolução sem big bang.', description: 'Correções, performance, segurança e evolução gradual de aplicações existentes, preservando regras de negócio.', deliverables: ['Performance e segurança', 'Evolução gradual', 'Suporte técnico'], interest: 'modernização de aplicações' },
 ]
 
 const pains = [
-  { icon: 'window' as const, title: 'Meu site não gera contato', text: 'A empresa é boa, mas o visitante não entende a oferta, não confia ou não encontra um caminho simples para chamar.', message: 'Olá, Anderson! Meu site não está gerando contato como deveria. Quero entender o que ajustar primeiro.' },
-  { icon: 'connect' as const, title: 'Minha operação vive em planilhas', text: 'Copiar e conferir dados à mão consome tempo, gera erro e atrasa decisões que deveriam ser simples.', message: 'Olá, Anderson! Minha operação depende de planilhas e retrabalho manual. Quero conversar sobre automação ou um sistema.' },
-  { icon: 'layers' as const, title: 'Meus sistemas não conversam', text: 'ERP, CRM, loja e financeiro isolados obrigam a equipe a redigitar a mesma informação em vários lugares.', message: 'Olá, Anderson! Meus sistemas não conversam entre si e isso gera retrabalho. Quero avaliar uma integração.' },
-  { icon: 'chart' as const, title: 'Meu sistema está lento ou antigo', text: 'Telas demoradas e código difícil de evoluir travam a operação e tornam cada melhoria mais arriscada.', message: 'Olá, Anderson! Meu sistema está lento ou difícil de evoluir. Quero entender as opções de modernização e performance.' },
+  { icon: 'window' as const, title: 'Minha empresa só existe no Instagram e no WhatsApp', text: 'Quem procura no Google não encontra um site próprio, não confere serviços e preços e acaba chamando o concorrente.', message: 'Olá, Anderson! Minha empresa só está no Instagram e no WhatsApp. Quero um site/catálogo próprio.' },
+  { icon: 'cart' as const, title: 'Meu catálogo é foto, PDF e print', text: 'O cliente pede preço um por um, você manda foto solta e a venda esfria antes de virar pedido.', message: 'Olá, Anderson! Meu catálogo hoje é foto/PDF no WhatsApp. Quero organizar isso em um catálogo online.' },
+  { icon: 'chat' as const, title: 'Pedido perdido em 200 conversas', text: 'Orçamento sem retorno, pedido sem status e cliente esperando resposta que ficou enterrada no WhatsApp.', message: 'Olá, Anderson! Estou perdendo pedidos e orçamentos nas conversas do WhatsApp. Quero organizar a entrada.' },
+  { icon: 'connect' as const, title: 'Planilha, retrabalho e sistema lento', text: 'Copiar dados à mão, sistemas que não conversam e telas demoradas consomem o dia da equipe.', message: 'Olá, Anderson! Minha operação vive em planilha/retrabalho ou sistema lento. Quero entender o primeiro passo.' },
 ]
 
 const complementaryServices = [
-  { name: 'Modernização e performance', interest: 'Modernização e performance' },
-  { name: 'Consultoria técnica', interest: 'Consultoria técnica' },
+  { name: 'Landing pages para vendas', interest: 'landing page para vendas' },
+  { name: 'Manutenção, suporte e performance', interest: 'manutenção, suporte e performance' },
 ]
 
 const projects = [
@@ -38,9 +37,9 @@ const projects = [
 
 const faqs = [
   ['Você atende empresas de qualquer cidade?', 'Sim. O atendimento pode ser feito de forma remota, com reuniões online e comunicação direta. Estou em Londrina, no Paraná, e o formato de trabalho é alinhado conforme o projeto.'],
-  ['Preciso ter o escopo do projeto pronto?', 'Não. Você pode começar explicando o problema, como funciona sua operação e o que gostaria de melhorar. A partir disso, podemos avaliar se uma etapa de diagnóstico é necessária para definir o escopo.'],
+  ['Preciso ter o escopo do projeto pronto?', 'Não. Comece pela triagem gratuita de até 15 minutos ou pelo Diagnóstico de Automação online. Você explica o problema e eu ajudo a definir o primeiro passo, sem compromisso.'],
   ['Você trabalha com sistemas que já existem?', 'Sim. Integração, manutenção evolutiva, modernização e investigação de performance fazem parte da minha experiência. A viabilidade depende de uma avaliação da tecnologia, do código e do contexto do sistema.'],
-  ['Quanto custa e quanto tempo leva?', 'Investimento e prazo dependem do escopo, das integrações e da complexidade. A proposta é definida depois de entender o seu cenário, com entregas e condições alinhadas antes do início.'],
+  ['Quanto custa e quanto tempo leva?', 'Site + catálogo pelo WhatsApp a partir de R$ 500, em até 7 dias, no escopo enxuto combinado. Sistemas, integrações, automações e modernização são orçados pelo escopo. Antes de fechar, você pode fazer uma triagem gratuita de até 15 minutos para entender o primeiro passo.'],
   ['Posso chamar direto no WhatsApp?', 'Sim. O WhatsApp Business é o canal mais direto para explicar o desafio e entender o próximo passo. Atendo de segunda a sexta, das 9h às 18h, de Londrina/PR e remotamente para todo o Brasil.'],
   ['Como funciona o suporte depois da entrega?', 'Suporte, manutenção, documentação e acompanhamento são combinados na proposta. Assim, você sabe o que está incluído e o que pode ser contratado como uma nova etapa.'],
 ]
@@ -48,27 +47,22 @@ const faqs = [
 export function HomePage() {
   return (
     <main id="main">
-      <Seo title="Anderson Domingos | Sites, sistemas e automação para empresas" description="Sites profissionais, lojas virtuais, sistemas web, automação, integração de sistemas e modernização para empresas. Anderson Domingos, em Londrina/PR, com atendimento remoto em todo o Brasil." path="/" />
+      <Seo title="Anderson Domingos" path="/" />
       <section className="hero">
         <div className="container hero-grid">
           <div className="hero-copy">
             <span className="eyebrow"><span className="status-dot" /> LONDRINA/PR · ATENDIMENTO REMOTO EM TODO O BRASIL</span>
-            <h1>Sua empresa travada<br />por site, planilha<br /><span>ou sistema lento?</span></h1>
-            <p className="hero-description"><strong>Tecnologia que resolve. Negócios que evoluem.</strong> Eu crio sites e lojas que conduzem o visitante ao contato, sistemas que organizam a operação e integrações que eliminam retrabalho — com escopo claro e conversa direta com quem constrói.</p>
-            <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Vim pelo site e quero explicar um desafio da minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Chamar no WhatsApp</a><a className="text-link" href={site.diagnosticUrl}>Fazer diagnóstico gratuito <Icon name="arrow" /></a></div>
-            <ul className="hero-trust"><li><Icon name="check" /> Direto com Anderson, sem intermediários</li><li><Icon name="check" /> Seg–sex, das 9h às 18h</li><li><Icon name="check" /> Não precisa ter o escopo pronto</li></ul>
+            <h1>Sua empresa vende pelo WhatsApp, mas perde pedido em foto solta e conversa?</h1>
+            <p className="hero-description"><strong>Tecnologia que resolve. Negócios que evoluem.</strong> Sou Anderson Domingos, engenheiro de software. Organizo sites, lojas, sistemas, integrações, automações e modernização para sua empresa vender e operar sem retrabalho — direto com quem constrói.</p><div className="hero-offer"><strong>Site + catálogo pelo WhatsApp a partir de R$ 500</strong><span>em até 7 dias · pagamento só após aprovar a prévia · triagem gratuita de até 15 minutos</span></div>
+            <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Quero a triagem gratuita de 15 min para entender o primeiro passo da minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Quero a triagem gratuita de 15 min</a><a className="button button-outline button-large" href="https://diagnostico.andersondom.com/" target="_blank" rel="noopener noreferrer">Diagnóstico gratuito <Icon name="arrow" /></a></div>
+            <ul className="hero-trust"><li><Icon name="check" /> Direto com Anderson, sem intermediários</li><li><Icon name="check" /> Londrina/PR · remoto para todo o Brasil</li><li><Icon name="check" /> Não precisa ter o escopo pronto</li></ul>
           </div>
           <div className="hero-visual">
-            <span className="visual-coordinate coordinate-top" aria-hidden="true">&lt;ideia&gt;</span>
-            <div className="profile-card">
-              <div className="profile-card-top"><span className="tiny-label">SEU PARCEIRO EM TECNOLOGIA</span><span className="profile-spark"><Icon name="code" /></span></div>
-              <div className="portrait-ring"><img src={site.photo} width="200" height="200" alt="Anderson Domingos, engenheiro de software" fetchPriority="high" /></div>
-              <h2>Anderson Domingos<span>Engenheiro de Software Sênior</span></h2>
-              <div className="profile-tags"><span>Sites &amp; lojas</span><span>Sistemas &amp; APIs</span><span>Automações</span></div>
-              <a className="profile-bottom" href={whatsappUrl('Olá, Anderson! Quero conversar sobre um projeto para minha empresa.')} target="_blank" rel="noopener noreferrer"><span className="status-dot" /> Chamar no WhatsApp Business <Icon name="diagonal" /></a>
-            </div>
+            <figure className="hero-photo">
+              <img src={site.photoReal} width="800" height="1000" alt="Anderson Domingos, engenheiro de software, foto profissional" fetchPriority="high" />
+              <figcaption><span className="status-dot" /><div><strong>Anderson Domingos</strong><span>Engenheiro de Software · 12+ anos</span></div><a href={whatsappUrl('Olá, Anderson! Vim pelo site e quero conversar sobre um projeto.')} target="_blank" rel="noopener noreferrer" aria-label="Chamar Anderson no WhatsApp"><Icon name="chat" /></a></figcaption>
+            </figure>
             <div className="experience-stamp"><span>12<span>+</span></span><div>anos transformando<br />desafios em soluções</div></div>
-            <span className="visual-coordinate coordinate-bottom" aria-hidden="true">&lt;/solução&gt;</span>
           </div>
         </div>
         <div className="container experience-strip">
@@ -89,7 +83,41 @@ export function HomePage() {
           ))}</div>
         </div>
       </section>
-      <DiagnosticPromo />
+      <section id="oferta" className="section offer-section" aria-labelledby="offer-title">
+        <div className="container offer-grid">
+          <div className="offer-copy">
+            <span className="eyebrow light">OFERTA DE ENTRADA</span>
+            <h2 id="offer-title">Site + catálogo pelo WhatsApp<br /><span>a partir de R$ 500, em até 7 dias.</span></h2>
+            <p>Para empresa que hoje vende só pelo Instagram, foto solta e conversa. O cliente vê produtos e preços, monta o pedido e chama no seu WhatsApp já com tudo organizado.</p>
+            <ul className="offer-list">
+              <li><Icon name="check" /> Página profissional com sua marca e serviços</li>
+              <li><Icon name="check" /> Catálogo com busca, categorias e preços</li>
+              <li><Icon name="check" /> Pedido montado enviado ao WhatsApp da empresa</li>
+              <li><Icon name="check" /> Link pronto para Instagram, Google e QR code</li>
+              <li><Icon name="check" /> Domínio no nome da empresa e 30 dias de ajuste simples</li>
+              <li><Icon name="check" /> Pagamento só após aprovar a prévia, sem mensalidade obrigatória</li>
+            </ul>
+            <p className="offer-note"><strong>Não entra neste escopo:</strong> loja com pagamento online, sistema sob medida, tráfego pago e produção de fotos. Isso é orçado à parte, se fizer sentido.</p>
+            <div className="hero-actions">
+              <a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Quero ver se o catálogo de R$ 500 serve para minha empresa. Pode me explicar o escopo?')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Ver se o catálogo de R$ 500 serve para minha empresa</a>
+              <a className="text-link light-link" href="https://diagnostico.andersondom.com/" target="_blank" rel="noopener noreferrer">Fazer diagnóstico gratuito <Icon name="arrow" /></a>
+            </div>
+            <p className="offer-note">Escopo enxuto combinado antes de começar. Não sabe se serve para você? Triagem gratuita de até 15 minutos no WhatsApp.</p>
+          </div>
+          <div className="catalog-demo" aria-label="Demonstração visual de catálogo online">
+            <div className="demo-phone">
+              <div className="demo-head"><span className="demo-logo">AD</span><div><strong>Catálogo da sua empresa</strong><span>demonstração · produtos de exemplo</span></div></div>
+              <div className="demo-search">Buscar produto ou serviço…</div>
+              <div className="demo-chips"><span className="active">Todos</span><span>Mais vendidos</span><span>Promoções</span></div>
+              {[['Produto em destaque','R$ 49,90'],['Serviço mais pedido','R$ 89,90'],['Kit completo','R$ 149,90']].map(([name,price])=>(
+                <div className="demo-item" key={name}><span className="demo-thumb" aria-hidden="true" /><div><strong>{name}</strong><span>{price}</span></div><span className="demo-add">Adicionar</span></div>
+              ))}
+              <div className="demo-cart"><span>3 itens selecionados</span><strong>Enviar pedido no WhatsApp</strong></div>
+            </div>
+            <p>Demonstração ilustrativa, sem cliente inventado. Na prática: cliente vê preço sem esperar resposta, pedido chega organizado no WhatsApp e o catálogo fica num link só para Instagram, Google e QR code. Seu catálogo usa seus produtos, preços e fotos reais.</p>
+          </div>
+        </div>
+      </section>
       <section id="servicos" className="section services-section">
         <div className="container">
           <div className="section-heading"><div><span className="eyebrow">COMO POSSO AJUDAR</span><h2>Do primeiro site<br />à próxima evolução.</h2></div><p>Soluções para apresentar, vender, conectar<br />e organizar — sem complexidade desnecessária.</p></div>
@@ -102,23 +130,7 @@ export function HomePage() {
             </article>
           ))}</div>
           <div className="complementary-services"><span>Também posso ajudar com</span><div>{complementaryServices.map((service) => <a key={service.interest} href={whatsappUrl(`Olá, Anderson! Tenho interesse em ${service.interest.toLowerCase()} para minha empresa.`)} target="_blank" rel="noopener noreferrer">{service.name}<Icon name="diagonal" /></a>)}</div></div>
-          <div className="services-note"><Icon name="chat" /><p>Não sabe por onde começar? <a href={site.diagnosticUrl}>Faça o diagnóstico gratuito</a> ou <a href={whatsappUrl('Olá, Anderson! Não sei exatamente qual serviço preciso. Posso explicar meu cenário?')} target="_blank" rel="noopener noreferrer">explique seu cenário no WhatsApp.</a></p></div>
-        </div>
-      </section>
-      <section className="section affiliate-section" aria-labelledby="affiliate-title">
-        <div className="container affiliate-panel">
-          <div className="affiliate-copy">
-            <span className="eyebrow">PRECISA COLOCAR UM SITE NO AR?</span>
-            <h2 id="affiliate-title">Hospedagem com estrutura para o seu próximo passo.</h2>
-            <p>Conheça a SuperDomínios, provedora de hospedagem, domínios e ferramentas para publicar seu site.</p>
-            <span className="affiliate-note">Link de afiliado. Se você contratar por esta indicação, posso receber uma comissão, sem custo adicional para você.</span>
-          </div>
-          <a className="affiliate-banner" href="https://painel.superdominios.org/aff.php?aff=8785" target="_blank" rel="sponsored noopener noreferrer" aria-label="Conhecer a hospedagem da SuperDomínios">
-            <picture>
-              <source media="(max-width: 700px)" srcSet="/assets/images/superdominios-336x280.png" />
-              <img src="/assets/images/superdominios-728x90.png" width="728" height="90" alt="SuperDomínios: hospedagem de sites ilimitada, criador de sites e loja virtual" loading="lazy" />
-            </picture>
-          </a>
+          <div className="services-note"><Icon name="chat" /><p>Não sabe por onde começar? <a href={whatsappUrl('Olá, Anderson! Não sei exatamente qual serviço preciso. Posso explicar meu cenário?')} target="_blank" rel="noopener noreferrer">Explique seu cenário no WhatsApp.</a></p></div>
         </div>
       </section>
       <section id="resultados" className="section results-section">
@@ -176,7 +188,7 @@ export function HomePage() {
         <div className="container">
           <div className="section-heading"><div><span className="eyebrow">DO PRIMEIRO CONTATO À EVOLUÇÃO</span><h2>Clareza em cada etapa.</h2></div><p>Você acompanha as decisões.<br />O projeto avança com direção.</p></div>
           <div className="process-grid">
-            <article><span className="step-number">01</span><h3>Entender</h3><p>Você chama no WhatsApp e explica o problema. Eu faço as perguntas certas sobre negócio e operação.</p></article>
+            <article><span className="step-number">01</span><h3>Triagem gratuita</h3><p>Até 15 minutos no WhatsApp, ou pelo diagnóstico online, para entender o problema e o primeiro passo.</p></article>
             <article><span className="step-number">02</span><h3>Planejar</h3><p>Alinhamos escopo, prioridades, investimento e entregas antes de começar.</p></article>
             <article><span className="step-number">03</span><h3>Construir</h3><p>Desenvolvimento com comunicação direta, validações e testes.</p></article>
             <article><span className="step-number">04</span><h3>Evoluir</h3><p>Entrega, documentação e próximos passos de acordo com o escopo combinado.</p></article>
