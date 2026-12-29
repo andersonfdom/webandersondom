@@ -34,7 +34,7 @@ export function Footer() {
         </div>
       </div>
       <div className="container footer-bottom">
-        <span>© {new Date().getFullYear()} Anderson Domingos. Todos os direitos reservados.</span>
+        <span>{`© ${new Date().getFullYear()} Anderson Domingos. Todos os direitos reservados.`}</span>
         <Link to="/privacidade">Privacidade</Link>
         <span><Icon name="pin" /> {site.address}</span>
         <span><Icon name="clock" /> {site.hours} · Atendimento remoto em todo o Brasil</span>

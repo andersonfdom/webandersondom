@@ -51,14 +51,14 @@ export function HomePage() {
           <div className="hero-copy">
             <span className="eyebrow"><span className="status-dot" /> LONDRINA/PR · ATENDIMENTO REMOTO EM TODO O BRASIL</span>
             <h1>Sua empresa vende pelo WhatsApp, mas perde pedido em foto solta e conversa?</h1>
-            <p className="hero-description"><strong>Tecnologia que resolve. Negócios que evoluem.</strong> Sou Anderson Domingos, engenheiro de software. Organizo sites, lojas, sistemas, integrações, automações e modernização para sua empresa vender e operar sem retrabalho — direto com quem constrói.</p><div className="hero-offer"><strong>Site + catálogo pelo WhatsApp a partir de R$ 500</strong><span>em até 7 dias · pagamento só após aprovar a prévia · triagem gratuita de até 15 minutos</span></div>
+            <p className="hero-description"><strong>Tecnologia que resolve. Negócios que evoluem.</strong> Sou Anderson Domingos, engenheiro de software. Organizo sites, lojas, sistemas, integrações, automações e modernização para sua empresa vender e operar sem retrabalho — direto com quem constrói.</p><div className="hero-offer"><strong>Site + catálogo pelo WhatsApp a partir de R$ 500</strong>{` `}<span>em até 7 dias · pagamento só após aprovar a prévia · triagem gratuita de até 15 minutos</span></div>
             <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Quero uma prévia gratuita do catálogo/site da minha empresa no WhatsApp. Pode me mostrar como ficaria?')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Quero prévia gratuita no WhatsApp</a><a className="button button-outline button-large" href="https://diagnostico.andersondom.com/" target="_blank" rel="noopener noreferrer">Diagnóstico gratuito <Icon name="arrow" /></a></div>
             <ul className="hero-trust"><li><Icon name="check" /> Direto com Anderson, sem intermediários</li><li><Icon name="check" /> Londrina/PR · remoto para todo o Brasil</li><li><Icon name="check" /> Não precisa ter o escopo pronto</li></ul>
           </div>
           <div className="hero-visual">
             <figure className="hero-photo">
               <img src={site.photoReal} width="800" height="1000" alt="Anderson Domingos, engenheiro de software, foto profissional" fetchPriority="high" />
-              <figcaption><span className="status-dot" /><div><strong>Anderson Domingos</strong><span>Engenheiro de Software · 12+ anos</span></div><a href={whatsappUrl('Olá, Anderson! Vim pelo site e quero conversar sobre um projeto.')} target="_blank" rel="noopener noreferrer" aria-label="Chamar Anderson no WhatsApp"><Icon name="chat" /></a></figcaption>
+              <figcaption><span className="status-dot" /><div><strong>Anderson Domingos</strong>{` `}<span>Engenheiro de Software · 12+ anos</span></div><a href={whatsappUrl('Olá, Anderson! Vim pelo site e quero conversar sobre um projeto.')} target="_blank" rel="noopener noreferrer" aria-label="Chamar Anderson no WhatsApp"><Icon name="chat" /></a></figcaption>
             </figure>
             <div className="experience-stamp"><span>12<span>+</span></span><div>anos transformando<br />desafios em soluções</div></div>
           </div>
