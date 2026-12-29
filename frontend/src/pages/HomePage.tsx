@@ -28,9 +28,9 @@ const complementaryServices = [
 ]
 
 const projects = [
-  { name: 'Catálogo no WhatsApp — demonstração', shortName: 'Catálogo WhatsApp', domain: 'demonstração ilustrativa', category: 'Prova PME', type: 'Demonstração rotulada', description: 'Exemplo de como cliente vê produtos e preços, monta o pedido e chama no WhatsApp já organizado. Sem cliente inventado: seu catálogo usa seus produtos, preços e fotos reais.', tags: ['Pedido organizado', 'Preço visível'], url: 'https://wa.me/5543991903568?text=Ol%C3%A1%2C%20Anderson!%20Quero%20ver%20a%20demonstra%C3%A7%C3%A3o%20do%20cat%C3%A1logo%20no%20WhatsApp.', theme: 'green', featured: true },
-  { name: 'Diagnóstico de Automação', shortName: 'Diagnóstico', domain: 'diagnostico.andersondom.com', category: 'Prova PME', type: 'Ferramenta gratuita', description: 'Quiz de 10 perguntas para estimar horas perdidas, gargalos e primeiro passo antes de investir. Prova prática de triagem, sem promessa de venda.', tags: ['10 perguntas', 'Primeiro passo'], url: 'https://diagnostico.andersondom.com/', theme: 'blue', featured: true },
-  { name: 'Projetos técnicos no GitHub', shortName: 'GitHub', domain: 'github.com/andersonfdom', category: 'Prova técnica', type: 'Código público', description: 'Projetos públicos de backend, RAG com citações, embeddings/banco vetorial e Machine Learning aplicado, com README, testes e limitações honestas.', tags: ['Java', 'Python/FastAPI', 'RAG'], url: 'https://github.com/andersonfdom', theme: 'gold' },
+  { name: 'Catálogo com cestinha e romaneio — demonstração', shortName: 'Cestinha + romaneio', domain: 'demonstração clicável', category: 'Demonstração', type: 'Demonstração de fluxo', description: 'Veja o fluxo funcionando: cliente escolhe produtos, ajusta quantidades, a cestinha soma e o pedido vai pronto para o WhatsApp. Demonstração, não é case de cliente pagante.', tags: ['Cestinha', 'Soma automática', 'Romaneio no WhatsApp'], url: 'https://andersonfdom.github.io/webandersondom/demos/audaz-makeup/', theme: 'green' },
+  { name: 'Catálogo de produtos com preço — demonstração', shortName: 'Catálogo com preço', domain: 'demonstração clicável', category: 'Demonstração', type: 'Demonstração de fluxo', description: 'Exemplo clicável de vitrine simples: produto, preço visível e chamada para o WhatsApp sem depender de foto solta no direct. Demonstração, sem depoimento ou resultado inventado.', tags: ['Preço visível', 'Link único', 'WhatsApp'], url: 'https://andersonfdom.github.io/webandersondom/demos/ciamix/', theme: 'blue' },
+  { name: 'Diagnóstico de Automação', shortName: 'Diagnóstico', domain: 'diagnostico.andersondom.com', category: 'Ferramenta gratuita', type: 'Triagem online', description: 'Quiz de 10 perguntas para estimar horas perdidas, gargalos e primeiro passo antes de investir em sistema, integração ou automação.', tags: ['10 perguntas', 'Primeiro passo'], url: 'https://diagnostico.andersondom.com/', theme: 'gold' },
 ]
 
 const faqs = [
@@ -45,14 +45,14 @@ const faqs = [
 export function HomePage() {
   return (
     <main id="main">
-      <Seo title="Anderson Domingos" path="/" />
+      <Seo title="Catálogo no WhatsApp, site para loja e sistemas sob medida | Anderson Domingos" description="Catálogo no WhatsApp e site para loja a partir de R$ 500, além de sistemas sob medida, integrações, automações e modernização. Londrina/PR e atendimento remoto nacional." path="/" />
       <section className="hero">
         <div className="container hero-grid">
           <div className="hero-copy">
             <span className="eyebrow"><span className="status-dot" /> LONDRINA/PR · ATENDIMENTO REMOTO EM TODO O BRASIL</span>
             <h1>Sua empresa vende pelo WhatsApp, mas perde pedido em foto solta e conversa?</h1>
             <p className="hero-description"><strong>Tecnologia que resolve. Negócios que evoluem.</strong> Sou Anderson Domingos, engenheiro de software. Organizo sites, lojas, sistemas, integrações, automações e modernização para sua empresa vender e operar sem retrabalho — direto com quem constrói.</p><div className="hero-offer"><strong>Site + catálogo pelo WhatsApp a partir de R$ 500</strong><span>em até 7 dias · pagamento só após aprovar a prévia · triagem gratuita de até 15 minutos</span></div>
-            <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Quero a triagem gratuita de 15 min para entender o primeiro passo da minha empresa.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Quero a triagem gratuita de 15 min</a><a className="button button-outline button-large" href="https://diagnostico.andersondom.com/" target="_blank" rel="noopener noreferrer">Diagnóstico gratuito <Icon name="arrow" /></a></div>
+            <div className="hero-actions"><a className="button button-whatsapp button-large" href={whatsappUrl('Olá, Anderson! Quero uma prévia gratuita do catálogo/site da minha empresa no WhatsApp. Pode me mostrar como ficaria?')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Quero prévia gratuita no WhatsApp</a><a className="button button-outline button-large" href="https://diagnostico.andersondom.com/" target="_blank" rel="noopener noreferrer">Diagnóstico gratuito <Icon name="arrow" /></a></div>
             <ul className="hero-trust"><li><Icon name="check" /> Direto com Anderson, sem intermediários</li><li><Icon name="check" /> Londrina/PR · remoto para todo o Brasil</li><li><Icon name="check" /> Não precisa ter o escopo pronto</li></ul>
           </div>
           <div className="hero-visual">
@@ -67,6 +67,27 @@ export function HomePage() {
           <p>EXPERIÊNCIA CONSTRUÍDA<br />EM GRANDES EMPRESAS</p>
           <div className="company-names" aria-label="Empresas da trajetória profissional"><span className="company-hitss">HITSS</span><span className="company-ey">EY</span><span className="company-sinqia">sinqia<span>.</span></span><span className="company-tcs">tcs<span>tata consultancy services</span></span></div>
           <Link to="/sobre">Conheça minha trajetória <Icon name="diagonal" /></Link>
+        </div>
+      </section>
+      <section className="section tracks-section" aria-labelledby="tracks-title">
+        <div className="container">
+          <div className="section-heading"><div><span className="eyebrow">ESCOLHA SUA TRILHA</span><h2 id="tracks-title">Vender melhor ou<br />operar sem retrabalho?</h2></div><p>Dois caminhos, mesmo contato direto.<br />Sites, lojas, sistemas, integrações, automações e modernização.</p></div>
+          <div className="tracks-grid">
+            <article className="track-card track-card-sales">
+              <span className="track-label">PARA VENDER PELO WHATSAPP</span>
+              <h3>Site para loja + catálogo no WhatsApp</h3>
+              <p>Cliente vê produto e preço, monta a cestinha, o total soma sozinho e o romaneio chega pronto no seu WhatsApp.</p>
+              <ul><li><Icon name="check" /> A partir de R$ 500, em até 7 dias</li><li><Icon name="check" /> Pagamento só após aprovar a prévia</li><li><Icon name="check" /> Sem mensalidade obrigatória</li></ul>
+              <a className="button button-whatsapp" href={whatsappUrl('Olá, Anderson! Quero uma prévia gratuita do catálogo/site da minha empresa no WhatsApp.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" /> Quero prévia gratuita no WhatsApp</a>
+            </article>
+            <article className="track-card">
+              <span className="track-label">PARA SISTEMAS/OPERAÇÃO</span>
+              <h3>Sistema sob medida, integração e modernização</h3>
+              <p>Para operação em planilha, retrabalho, sistema lento ou ferramentas que não conversam. Escopo e investimento definidos antes de começar.</p>
+              <ul><li><Icon name="check" /> Sistemas, APIs e automações</li><li><Icon name="check" /> Modernização sem parar a operação</li><li><Icon name="check" /> Triagem gratuita de até 15 minutos</li></ul>
+              <a className="button button-outline" href={whatsappUrl('Olá, Anderson! Quero avaliar sistema sob medida, integração, automação ou modernização para minha empresa.')} target="_blank" rel="noopener noreferrer">Avaliar minha operação <Icon name="arrow" /></a>
+            </article>
+          </div>
         </div>
       </section>
       <section id="dores" className="section pains-section" aria-labelledby="pains-title">
@@ -147,7 +168,7 @@ export function HomePage() {
         <div className="container">
           <div className="section-heading"><div><span className="eyebrow">PROVA PRÁTICA</span><h2 id="portfolio-title">Veja antes<br />de decidir.</h2></div><p>Demonstrações clicáveis e rotuladas,<br />sem cliente ou depoimento inventado.</p></div>
           <div className="portfolio-grid">{projects.map((project) => (
-            <a className={`portfolio-card${project.featured ? ' portfolio-card-featured' : ''}`} key={project.domain} href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Visitar ${project.name} (abre em nova aba)`}>
+            <a className="portfolio-card" key={project.name} href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Visitar ${project.name} (abre em nova aba)`}>
               <div className={`portfolio-preview portfolio-theme-${project.theme}`} aria-hidden="true">
                 <div className="preview-browser"><span className="preview-dots"><i /><i /><i /></span><span>{project.domain}</span><Icon name="diagonal" /></div>
                 <div className="preview-canvas">

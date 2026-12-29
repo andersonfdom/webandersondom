@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 
-export const defaultDescription = 'Sites profissionais, lojas virtuais, sistemas web, automação, integração de sistemas e modernização para empresas. Anderson Domingos, em Londrina/PR, com atendimento remoto em todo o Brasil.'
+export const defaultDescription = 'Catálogo no WhatsApp e site para loja a partir de R$ 500, além de sistemas sob medida, integrações, automações e modernização. Anderson Domingos, Londrina/PR e atendimento remoto nacional.'
 
 type SeoProps = {
   title: string

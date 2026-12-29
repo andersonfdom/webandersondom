@@ -8,9 +8,10 @@ export const site = {
   instagram: 'https://www.instagram.com/andersondom.dev/',
   github: 'https://github.com/andersonfdom',
   youtube: 'https://www.youtube.com/@andersonfdomingos',
-  address: 'Rua Takabumi Murata, 303, Palhano, Londrina/PR, CEP 86055-580',
+  address: 'Londrina/PR · atendimento remoto nacional',
   hours: 'Segunda a sexta, das 9h às 18h',
   photo: '/assets/images/anderson-domingos.jpg',
+  photoReal: '/assets/images/anderson-domingos-real.jpg',
   diagnosticUrl: 'https://diagnostico.andersondom.com/',
   diagnosticAppUrl: 'https://diagnostico-de-automacao-para-empresas.hotmart.app/',
 }
