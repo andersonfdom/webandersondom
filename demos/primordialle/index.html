@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Primordialle Clínica Capilar | Agende pelo WhatsApp</title>
+  <meta name="description" content="Primordialle Clínica Capilar: terapia capilar, cortes, luzes, mechas, morena iluminada, alinhamento, químicas, restauração, pés, mãos e couro cabeludo. Agende pelo WhatsApp.">
+  <style>
+    :root{
+      --bg:#fbf7f2; --ink:#2b211c; --muted:#75665e; --brand:#7a4a35; --brand2:#b9855f;
+      --soft:#f2e7dc; --card:#ffffff; --line:#eadfd4; --wa:#1faa55; --wa-dark:#128c4a;
+      --radius:22px; --shadow:0 18px 45px rgba(90,58,38,.13);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+    a{color:inherit}
+    .wrap{width:min(1120px,100% - 32px);margin:0 auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(251,247,242,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .mark{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-family:Georgia,serif;font-size:24px;box-shadow:var(--shadow)}
+    .brand strong{display:block;font-family:Georgia,serif;font-size:21px;letter-spacing:.02em;line-height:1}
+    .brand span{display:block;color:var(--muted);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-top:4px}
+    .nav a.cta{white-space:nowrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 20px;text-decoration:none;font-weight:750;border:1px solid transparent;transition:.2s}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 28px rgba(31,170,85,.28)}
+    .btn-wa:hover{background:var(--wa-dark)}
+    .btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+    .hero{position:relative;overflow:hidden;padding:58px 0 46px;background:
+      radial-gradient(circle at 85% 10%,rgba(185,133,95,.34),transparent 34%),
+      radial-gradient(circle at 8% 88%,rgba(122,74,53,.16),transparent 36%),
+      linear-gradient(180deg,#fffaf5,var(--bg))}
+    .hero-grid{display:grid;gap:34px;align-items:center}
+    .eyebrow{color:var(--brand);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
+    h1{font-family:Georgia,serif;font-size:clamp(42px,8vw,76px);line-height:.98;margin:14px 0 18px;font-weight:500}
+    h1 em{color:var(--brand);font-style:italic}
+    .lead{font-size:clamp(17px,2.5vw,21px);color:var(--muted);max-width:650px;margin:0 0 26px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:var(--muted);font-size:14px}
+    .visual{position:relative;min-height:430px;border-radius:34px;background:
+      linear-gradient(160deg,rgba(43,33,28,.06),rgba(122,74,53,.22)),
+      radial-gradient(circle at 30% 20%,#fff 0 8%,transparent 9%),
+      linear-gradient(135deg,#e9d6c4,#b9855f 58%,#6f4230);
+      box-shadow:var(--shadow);overflow:hidden}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.45);border-radius:50%}
+    .visual:before{width:360px;height:360px;right:-130px;top:-120px}
+    .visual:after{width:250px;height:250px;left:-90px;bottom:-100px}
+    .visual-card{position:absolute;left:22px;right:22px;bottom:22px;background:rgba(255,255,255,.94);border-radius:24px;padding:22px;box-shadow:var(--shadow)}
+    .visual-card h2{font-family:Georgia,serif;font-weight:500;font-size:28px;margin:0 0 6px}
+    .visual-card p{margin:0;color:var(--muted)}
+    .monogram{position:absolute;top:34px;left:34px;color:rgba(255,255,255,.92);font-family:Georgia,serif;font-size:118px;line-height:1;text-shadow:0 18px 40px rgba(0,0,0,.18)}
+    section{padding:58px 0}
+    .section-head{max-width:720px;margin-bottom:28px}
+    h2.title{font-family:Georgia,serif;font-size:clamp(32px,5vw,48px);font-weight:500;line-height:1.08;margin:8px 0 10px}
+    .section-head p{color:var(--muted);margin:0;font-size:17px}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+    .service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 8px 26px rgba(90,58,38,.06)}
+    .service .icon{width:42px;height:42px;border-radius:14px;background:var(--soft);display:grid;place-items:center;color:var(--brand);font-size:21px;margin-bottom:14px}
+    .service h3{margin:0 0 7px;font-size:19px}
+    .service p{margin:0;color:var(--muted);font-size:15px}
+    .service a{display:inline-block;margin-top:15px;color:var(--brand);font-weight:800;text-decoration:none}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+    .step{background:#2b211c;color:#fff;border-radius:var(--radius);padding:24px}
+    .step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--brand2);margin-bottom:16px}
+    .step h3{margin:0 0 7px}.step p{margin:0;color:#e8dcd2}
+    .split{display:grid;gap:22px;align-items:stretch}
+    .panel{background:#fff;border:1px solid var(--line);border-radius:30px;padding:28px;box-shadow:0 10px 32px rgba(90,58,38,.07)}
+    .panel h3{font-family:Georgia,serif;font-size:30px;font-weight:500;margin:0 0 12px}
+    .check{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+    .check li{padding-left:30px;position:relative;color:var(--muted)}
+    .check li:before{content:"✓";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:var(--soft);color:var(--brand);display:grid;place-items:center;font-weight:900;font-size:13px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .photo{min-height:190px;border-radius:24px;background:linear-gradient(145deg,#ead9c8,#c59a76);position:relative;overflow:hidden}
+    .photo:nth-child(2){background:linear-gradient(145deg,#f4e8dc,#a97857)}
+    .photo:nth-child(3){background:linear-gradient(145deg,#dfc6ae,#7a4a35)}
+    .photo span{position:absolute;left:16px;bottom:14px;background:rgba(255,255,255,.92);border-radius:999px;padding:6px 11px;font-size:13px;font-weight:750;color:var(--brand)}
+    .final{background:linear-gradient(135deg,var(--brand),#4a2d20);color:#fff;border-radius:34px;padding:36px;text-align:center;box-shadow:var(--shadow)}
+    .final h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 12px}
+    .final p{color:#f0e2d6;max-width:650px;margin:0 auto 24px}
+    footer{padding:30px 0 104px;color:var(--muted);font-size:14px}
+    .footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:22px}
+    .float-wa{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:10px;background:var(--wa);color:#fff;text-decoration:none;font-weight:850;border-radius:999px;padding:15px 19px;box-shadow:0 16px 36px rgba(31,170,85,.35)}
+    .float-wa svg{width:24px;height:24px;fill:currentColor}
+    @media(min-width:860px){.hero-grid{grid-template-columns:1.05fr .95fr}.split{grid-template-columns:1fr 1fr}.hero{padding:78px 0 66px}}
+    @media(max-width:640px){.nav .cta{display:none}.visual{min-height:390px}.gallery{grid-template-columns:1fr}.photo{min-height:150px}.final{padding:28px 20px}.float-wa{left:16px;right:16px;justify-content:center}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Primordialle Clínica Capilar">
+        <span class="mark">P</span>
+        <span><strong>Primordialle</strong><span>Clínica Capilar</span></span>
+      </a>
+      <a class="btn btn-wa cta" href="https://wa.me/5579991272175?text=Ol%C3%A1%2C%20Mary!%20Vim%20pela%20p%C3%A1gina%20da%20Primordialle%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Cuidado capilar com atendimento personalizado</div>
+          <h1>Seu cabelo merece <em>atenção de verdade.</em></h1>
+          <p class="lead">Na Primordialle, você encontra terapia capilar, cor, corte, tratamento e cuidados para couro cabeludo, pés e mãos em um só lugar.</p>
+          <div class="actions">
+            <a class="btn btn-wa" href="https://wa.me/5579991272175?text=Ol%C3%A1%2C%20Mary!%20Vim%20pela%20p%C3%A1gina%20da%20Primordialle%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Quero agendar</a>
+            <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+          </div>
+          <div class="trust">
+            <span class="pill">Terapia capilar</span>
+            <span class="pill">Cor e mechas</span>
+            <span class="pill">Tratamento e restauração</span>
+          </div>
+        </div>
+        <div class="visual" aria-label="Primordialle Clínica Capilar">
+          <div class="monogram">P</div>
+          <div class="visual-card">
+            <h2>Primordialle Clínica Capilar</h2>
+            <p>Escolha o serviço, chame no WhatsApp e combine o melhor horário para você.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="servicos">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Serviços</div>
+          <h2 class="title">Cuidado completo para cabelo, couro cabeludo, pés e mãos</h2>
+          <p>Toque em um serviço para chamar no WhatsApp já dizendo o que você procura.</p>
+        </div>
+        <div class="services" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Como funciona</div>
+          <h2 class="title">Agendar é simples</h2>
+        </div>
+        <div class="steps">
+          <article class="step"><b>1</b><h3>Escolha o serviço</h3><p>Veja a lista e escolha o cuidado que você quer fazer.</p></article>
+          <article class="step"><b>2</b><h3>Chame no WhatsApp</h3><p>A mensagem já vai preenchida com o serviço escolhido.</p></article>
+          <article class="step"><b>3</b><h3>Combine o horário</h3><p>Você confirma disponibilidade e tira suas dúvidas direto com a Mary.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <article class="panel">
+          <div class="eyebrow">Por que a Primordialle</div>
+          <h3>Atendimento próximo, sem complicação</h3>
+          <ul class="check">
+            <li>Serviços capilares e de beleza reunidos em um só lugar.</li>
+            <li>Conversa direta pelo WhatsApp para escolher o serviço certo.</li>
+            <li>Cuidado com cabelo e couro cabeludo, do tratamento à finalização.</li>
+            <li>Opções para mudar o visual ou recuperar a saúde dos fios.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <div class="eyebrow">Nosso espaço</div>
+          <h3>Conheça a Primordialle</h3>
+          <div class="gallery" aria-label="Área de fotos da Primordialle">
+            <div class="photo"><span>Clínica capilar</span></div>
+            <div class="photo"><span>Tratamentos</span></div>
+            <div class="photo"><span>Beleza e cuidado</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="final">
+          <h2>Pronta para cuidar do seu cabelo?</h2>
+          <p>Chame a Mary no WhatsApp, diga qual serviço você procura e combine seu horário.</p>
+          <a class="btn btn-wa" href="https://wa.me/5579991272175?text=Ol%C3%A1%2C%20Mary!%20Vim%20pela%20p%C3%A1gina%20da%20Primordialle%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer">
+      <span><strong>Primordialle Clínica Capilar</strong> · Mary Costa</span>
+      <span>Página preparada por Anderson Domingos</span>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/5579991272175?text=Ol%C3%A1%2C%20Mary!%20Vim%20pela%20p%C3%A1gina%20da%20Primordialle%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp da Primordialle">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm5.9 16.8c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.6-.4.9-.4h.6c.2 0 .5-.1.7.5l1 2.4c.1.2.1.4 0 .6l-.4.6-.5.5c-.1.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.4 1.1c.3.2.5.3.6.4 0 .1 0 .7-.3 1.4Z"/></svg>
+    Agendar pelo WhatsApp
+  </a>
+
+  <script>
+    const phone = '5579991272175';
+    const services = [
+      ['Terapia capilar','Cuidado direcionado para a saúde do cabelo e do couro cabeludo.','✦'],
+      ['Cortes','Corte pensado para o seu estilo, rotina e formato do cabelo.','✂'],
+      ['Luzes','Iluminação dos fios para renovar o visual.','☀'],
+      ['Mechas','Mechas para dar movimento, contraste e leveza ao cabelo.','〰'],
+      ['Morena iluminada','Pontos de luz suaves para valorizar cabelos castanhos.','◐'],
+      ['Alinhamento','Alinhamento para fios mais disciplinados e com acabamento bonito.','═'],
+      ['Químicas','Procedimentos químicos com orientação para o seu tipo de cabelo.','⚗'],
+      ['Restauração','Tratamento para recuperar fios danificados e sem vida.','♡'],
+      ['Pés e mãos','Cuidado e acabamento para pés e mãos.','✋'],
+      ['Couro cabeludo','Atenção especial à saúde e ao equilíbrio do couro cabeludo.','◎']
+    ];
+    document.getElementById('serviceGrid').innerHTML = services.map(([name, desc, icon]) => {
+      const msg = encodeURIComponent(`Olá, Mary! Vim pela página da Primordialle e quero agendar: ${name}. Pode me passar os horários disponíveis?`);
+      return `<article class="service"><div class="icon" aria-hidden="true">${icon}</div><h3>${name}</h3><p>${desc}</p><a href="https://wa.me/${phone}?text=${msg}" target="_blank" rel="noopener">Agendar este serviço →</a></article>`;
+    }).join('');
+  </script>
+</body>
+</html>
